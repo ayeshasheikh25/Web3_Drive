@@ -28,7 +28,7 @@ Users connect a MetaMask wallet, upload files through the backend to IPFS using 
 
 ![File sharing page with me](public/shared_with_me.PNG)
 
-### Demo GIF
+### Demo Video
 
 ![Web3 Drive demo](public/video%20demo.mp4)
 
