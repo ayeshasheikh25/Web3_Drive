@@ -17,7 +17,7 @@ export const connectAndCreateToken = (req, res) => {
     res.cookie("token", token, {
       httpOnly: true,
       secure: true,
-      sameSite: "strict",
+      sameSite: "none",
       maxAge: 1 * 60 * 60 * 1000,
     });
     return res
